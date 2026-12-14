@@ -12,67 +12,67 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#0a0a0a;color:#fff;font-family:Poppins,sans-serif}
+body{margin:0;background:#F6F3EE;color:#111;font-family:Poppins,sans-serif}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1100px;margin:0 auto;padding:0 22px}
-.top{display:flex;align-items:center;gap:12px;padding:20px 0}
-.top img{width:40px;height:40px;border-radius:50%;object-fit:cover}
-.top b{font-size:16px}
-.top a.home{margin-left:auto;font-size:14px;color:#8f8f8f}
-.hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:30px 0 60px}
-.pill{display:inline-block;font-size:12px;font-weight:700;letter-spacing:1.6px;color:#3BA7FF;background:rgba(59,167,255,.12);border:1px solid rgba(59,167,255,.35);border-radius:999px;padding:6px 14px;text-transform:uppercase;margin:0 0 18px}
-h1{font-size:54px;line-height:1.05;font-weight:800;margin:0 0 18px;letter-spacing:-1px}
-h1 span{color:#3BA7FF}
-.sub{color:#D0D0D0;font-size:18px;line-height:1.6;margin:0 0 26px;max-width:520px}
-.form{min-height:60px;margin:0 0 12px}
-.fine{color:#8f8f8f;font-size:13px;margin:0}
+.top{display:flex;align-items:center;padding:22px 0}
+.top b{font-size:18px;font-weight:800}
+.top a.home{margin-left:auto;font-size:14px;color:#666}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding:20px 0 50px}
+.pill{display:inline-block;font-size:12px;font-weight:700;letter-spacing:1.6px;color:#1E7FD6;background:#E3F1FF;border-radius:999px;padding:6px 14px;text-transform:uppercase;margin:0 0 18px}
+h1{font-size:56px;line-height:1.04;font-weight:800;margin:0 0 18px;letter-spacing:-1.2px}
+h1 span{color:#1E8FF0}
+.sub{color:#444;font-size:18px;line-height:1.6;margin:0 0 24px;max-width:500px}
+.formbox{background:#fff;border:1px solid #e6e1d8;border-radius:16px;padding:16px;max-width:520px;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.form{min-height:50px}
+.fine{color:#555;font-size:13px;font-weight:600;margin:10px 2px 0}
 .hero img{width:100%;height:auto;display:block}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 70px}
-.stat{background:#151515;border:1px solid #262626;border-radius:18px;padding:22px;text-align:center}
-.stat b{display:block;font-size:34px;color:#3BA7FF;font-weight:800;line-height:1.1}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);background:#111;color:#fff;border-radius:20px;margin:0 0 70px;overflow:hidden}
+.stat{padding:24px;text-align:center;border-right:1px solid #2a2a2a}.stat:last-child{border:0}
+.stat b{display:block;font-size:36px;color:#3BA7FF;font-weight:800;line-height:1.1}
 .stat span{color:#D0D0D0;font-size:14px}
-h2{font-size:34px;font-weight:800;margin:0 0 10px;letter-spacing:-.5px}
-.lead{color:#D0D0D0;font-size:16px;line-height:1.6;margin:0 0 28px;max-width:640px}
+h2{font-size:36px;font-weight:800;margin:0 0 10px;letter-spacing:-.6px}
+.lead{color:#444;font-size:16px;line-height:1.6;margin:0 0 28px;max-width:660px}
 .parts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:0 0 70px}
-.part{background:#151515;border:1px solid #262626;border-radius:18px;padding:22px}
-.part i{font-style:normal;color:#3BA7FF;font-weight:800;font-size:13px;letter-spacing:1px}
+.part{background:#fff;border:1px solid #e6e1d8;border-radius:18px;padding:22px}
+.part i{font-style:normal;color:#1E8FF0;font-weight:800;font-size:13px;letter-spacing:1px}
 .part h3{margin:6px 0 8px;font-size:21px}
-.part p{margin:0;color:#D0D0D0;font-size:14px;line-height:1.55}
-.part small{display:block;margin-top:12px;color:#8f8f8f;font-size:12px;line-height:1.5}
+.part p{margin:0;color:#444;font-size:14px;line-height:1.55}
+.part small{display:block;margin-top:14px;padding-top:12px;border-top:1px solid #eee;color:#777;font-size:12px;line-height:1.5}
 .pages{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:0 0 70px}
-.pages img{width:100%;border-radius:10px;display:block;box-shadow:0 14px 40px rgba(0,0,0,.5);background:#fff}
-.me{display:grid;grid-template-columns:200px 1fr;gap:34px;align-items:center;background:#151515;border:1px solid #262626;border-radius:22px;padding:30px;margin:0 0 70px}
-.me img{width:200px;height:200px;border-radius:50%;object-fit:cover;border:4px solid #3BA7FF}
-.me p{color:#D0D0D0;font-size:16px;line-height:1.7;margin:0 0 12px}
-.me .sig{font-weight:700;color:#fff;margin:0}
-.end{text-align:center;padding:10px 0 80px}
-.end .lead{margin:0 auto 24px}
+.pages img{width:100%;border-radius:10px;display:block;box-shadow:0 14px 34px rgba(0,0,0,.14);background:#fff}
+.me{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:center;margin:0 0 70px}
+.me img{width:260px;height:340px;border-radius:20px;object-fit:cover;object-position:50% 15%}
+.me p{color:#333;font-size:16px;line-height:1.7;margin:0 0 12px}
+.me .sig{font-weight:800;font-size:18px;margin:0}
+.end{background:#111;color:#fff;border-radius:24px;text-align:center;padding:50px 24px;margin:0 0 30px}
+.end .lead{color:#D0D0D0;margin:0 auto 24px}
 .btn{display:inline-block;background:#3BA7FF;color:#0a0a0a;font-weight:600;font-size:17px;border-radius:12px;padding:16px 34px}
 .btn:hover{background:#62b9ff}
-.foot{color:#555;font-size:12px;text-align:center;padding:0 0 30px}
+.foot{color:#888;font-size:12px;text-align:center;padding:0 0 30px}
 @media(max-width:860px){
- .hero{grid-template-columns:1fr;gap:10px;padding:10px 0 40px}
- .hero .pic{order:-1;max-width:440px;margin:0 auto}
+ .hero{grid-template-columns:1fr;gap:6px;padding:0 0 40px}
+ .hero .pic{order:-1;max-width:420px;margin:0 auto}
  h1{font-size:38px}.sub{font-size:16px}
- .stats{grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:50px}.stat{padding:14px 6px}.stat b{font-size:24px}.stat span{font-size:12px}
- h2{font-size:27px}
+ .stats{margin-bottom:50px}.stat{padding:14px 6px}.stat b{font-size:24px}.stat span{font-size:12px}
+ h2{font-size:28px}
  .parts{grid-template-columns:1fr 1fr;gap:10px;margin-bottom:50px}.part{padding:16px}.part h3{font-size:18px}
  .pages{grid-template-columns:1fr 1fr;gap:10px;margin-bottom:50px}
- .me{grid-template-columns:1fr;text-align:center;padding:24px;margin-bottom:50px}.me img{margin:0 auto;width:150px;height:150px}
+ .me{grid-template-columns:1fr;gap:20px;margin-bottom:50px}.me img{width:100%;height:360px}
 }
 </style>
 </head>
 <body>
 <div class="wrap">
- <div class="top"><img src="/img/headshot.jpg" alt="Jay Boice"><b>Jay Boice</b><a class="home" href="/">jayboice.co</a></div>
+ <div class="top"><b>Jay Boice</b><a class="home" href="/">jayboice.co</a></div>
 
  <section class="hero" id="get">
   <div>
    <p class="pill">Free guide</p>
    <h1>Stay pain free and <span>keep playing</span> at any age.</h1>
-   <p class="sub">Bulletproof Your Body is the 12 moves I use for my neck, shoulders, back, and knees, in two 10-minute routines. Put in your email and it's yours, plus one short email a week from me on staying strong, fast, and athletic as you get older.</p>
-   <div class="form"><script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="d2eae077-2e41-49f3-b8f4-4567e377fd24"></script></div>
-   <p class="fine">Free. One email a week. Unsubscribe anytime.</p>
+   <p class="sub">The 12 moves I use to keep my neck, shoulders, back, and knees healthy. Two 10-minute routines. No gym needed.</p>
+   <div class="formbox"><div class="form"><script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="d2eae077-2e41-49f3-b8f4-4567e377fd24"></script></div></div>
+   <p class="fine">Free guide plus one short email a week from me. Unsubscribe anytime.</p>
   </div>
   <div class="pic"><img src="/img/bulletproof-hero.png" alt="Bulletproof Your Body guide on a phone with pages from inside"></div>
  </section>
@@ -102,7 +102,7 @@ h2{font-size:34px;font-weight:800;margin:0 0 10px;letter-spacing:-.5px}
  </div>
 
  <div class="me">
-  <img src="/img/headshot.jpg" alt="Jay Boice">
+  <img src="/img/jay-garage.jpg" alt="Jay Boice">
   <div>
    <h2>Hey, I'm Jay.</h2>
    <p>I'm 38 and I still dunk, lift heavy, and play like I did at 25. Not because I got lucky. Because I stopped getting hurt. My back, shoulders, and knees all used to push back. What fixed it wasn't a program. It was a few boring moves, done every week.</p>
