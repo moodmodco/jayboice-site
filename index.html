@@ -52,7 +52,8 @@ a{text-decoration:none;color:inherit}
 .prod b{display:block;font-size:16px}
 .prod span{color:#8f8f8f;font-size:13px;line-height:1.4;display:block}
 .prod .amt{margin-left:auto;font-weight:700;color:#3BA7FF;white-space:nowrap}
-.row3{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:20px}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}
+.row3 .p{min-height:72px}.mmrow{display:flex;gap:14px;align-items:center;margin:0 0 16px}.mmrow img{width:86px;height:86px;border-radius:12px;object-fit:cover;flex:none}.mmrow .list{margin:0}
 .mm{display:flex;gap:16px;align-items:center;margin:0 0 16px}
 .mm img{width:96px;height:96px;border-radius:14px;object-fit:cover;flex:none}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -143,15 +144,16 @@ a{text-decoration:none;color:inherit}
  <div class="row3">
   <div class="card small">
    <p class="eyebrow">My daily drink</p>
-   <div class="mm">
+   <h2 class="h">Mood Mod</h2>
+   <p class="p">What I drink every afternoon to keep stress in check. No caffeine.</p>
+   <div class="mmrow">
     <img src="img/mood-mod.jpg" alt="Jay drinking Mood Mod">
-    <div><h2 class="h">Mood Mod</h2><p class="p" style="margin:0">What I drink every afternoon for stress. Saffron, L-theanine, and magnesium.</p></div>
+    <ul class="list" style="font-size:14px;line-height:1.9">
+     <li>30mg saffron (Affron)</li>
+     <li>200mg L-theanine</li>
+     <li>100mg magnesium</li>
+    </ul>
    </div>
-   <ul class="list" style="font-size:14px;line-height:1.9">
-    <li>30mg saffron (Affron)</li>
-    <li>200mg L-theanine</li>
-    <li>100mg magnesium glycinate</li>
-   </ul>
    <div class="two">
     <a class="btn" href="https://www.amazon.com/dp/B0HGD958CN?maas=maas_adg_18C8A08332E437C630122FBE49948EFE_afap_abs&ref_=aa_maas&tag=maas">Amazon</a>
     <a class="btn ghost" href="https://moodmod.co/?utm_source=jayboice&utm_medium=link_page&utm_campaign=jayboice_co">moodmod.co</a>
@@ -167,7 +169,7 @@ a{text-decoration:none;color:inherit}
   <div class="card small">
    <p class="eyebrow">Build your own</p>
    <h2 class="h">Start a Community</h2>
-   <p class="p">Skool is what I use to run Age Proof. If you want to build your own, this is where I'd start.</p>
+   <p class="p">Skool runs Age Proof. If you want to build your own, start here.</p>
    <ul class="list" style="font-size:14px;line-height:1.9">
     <li>Courses, chat, and events in one place</li>
     <li>Free or paid, your call</li>
