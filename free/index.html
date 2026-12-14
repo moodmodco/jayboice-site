@@ -27,10 +27,10 @@ h1 span{color:#1E8FF0}
 .form{min-height:50px}
 .fine{color:#555;font-size:13px;font-weight:600;margin:10px 2px 0}
 .hero img{width:100%;height:auto;display:block}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);background:#111;color:#fff;border-radius:20px;margin:0 0 70px;overflow:hidden}
-.stat{padding:24px;text-align:center;border-right:1px solid #2a2a2a}.stat:last-child{border:0}
-.stat b{display:block;font-size:36px;color:#3BA7FF;font-weight:800;line-height:1.1}
-.stat span{color:#D0D0D0;font-size:14px}
+.stats{display:flex;gap:36px;margin:0 0 64px;padding:22px 0;border-top:1px solid #e2dcd1;border-bottom:1px solid #e2dcd1}
+.stat{display:flex;align-items:baseline;gap:10px}
+.stat b{font-size:30px;color:#1E8FF0;font-weight:800;line-height:1}
+.stat span{color:#444;font-size:14px;font-weight:500}
 h2{font-size:36px;font-weight:800;margin:0 0 10px;letter-spacing:-.6px}
 .lead{color:#444;font-size:16px;line-height:1.6;margin:0 0 28px;max-width:660px}
 .parts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:0 0 70px}
@@ -54,7 +54,7 @@ h2{font-size:36px;font-weight:800;margin:0 0 10px;letter-spacing:-.6px}
  .hero{grid-template-columns:1fr;gap:6px;padding:0 0 40px}
  .hero .pic{order:-1;max-width:420px;margin:0 auto}
  h1{font-size:38px}.sub{font-size:16px}
- .stats{margin-bottom:50px}.stat{padding:14px 6px}.stat b{font-size:24px}.stat span{font-size:12px}
+ .stats{flex-direction:column;gap:10px;margin-bottom:44px}.stat b{font-size:24px}
  h2{font-size:28px}
  .parts{grid-template-columns:1fr 1fr;gap:10px;margin-bottom:50px}.part{padding:16px}.part h3{font-size:18px}
  .pages{grid-template-columns:1fr 1fr;gap:10px;margin-bottom:50px}
@@ -84,7 +84,7 @@ h2{font-size:36px;font-weight:800;margin:0 0 10px;letter-spacing:-.6px}
  </div>
 
  <h2>What's inside</h2>
- <p class="lead">Each section starts with a simple test so you know where you stand, then three moves with an easier and a harder version of each. No gym needed. A band, a bar, a wall, and a step.</p>
+ <p class="lead">A quick test, then three moves for each. Just a band, a bar, a wall, and a step.</p>
  <div class="parts">
   <div class="part"><i>01</i><h3>Neck</h3><p>Undo the phone and desk posture.</p><small>Chin tucks, 4-way neck holds, lying neck curls</small></div>
   <div class="part"><i>02</i><h3>Shoulders</h3><p>Hang, pull, and rotate for healthy joints.</p><small>Dead hang, band pull-aparts, external rotations</small></div>
@@ -93,7 +93,7 @@ h2{font-size:36px;font-weight:800;margin:0 0 10px;letter-spacing:-.6px}
  </div>
 
  <h2>A look inside</h2>
- <p class="lead">15 pages. Clear steps, a scorecard, and a 4-week tracker so you can see yourself get better.</p>
+ <p class="lead">15 pages, with a scorecard and a 4-week tracker.</p>
  <div class="pages">
   <img src="/img/bp-p4.jpg" alt="Neck section page" loading="lazy">
   <img src="/img/bp-p6.jpg" alt="Shoulders section page" loading="lazy">
@@ -101,19 +101,9 @@ h2{font-size:36px;font-weight:800;margin:0 0 10px;letter-spacing:-.6px}
   <img src="/img/bp-p12.jpg" alt="The routines page" loading="lazy">
  </div>
 
- <div class="me">
-  <img src="/img/jay-garage.jpg" alt="Jay Boice">
-  <div>
-   <h2>Hey, I'm Jay.</h2>
-   <p>I'm 38 and I still dunk, lift heavy, and play like I did at 25. Not because I got lucky. Because I stopped getting hurt. My back, shoulders, and knees all used to push back. What fixed it wasn't a program. It was a few boring moves, done every week.</p>
-   <p>This guide is exactly what I do. Start with the tests, run the routines for four weeks, and retest.</p>
-   <p class="sig">Jay</p>
-  </div>
- </div>
-
  <div class="end">
   <h2>Get the free guide</h2>
-  <p class="lead">It goes straight to your inbox.</p>
+  <p class="lead">Free. Straight to your inbox.</p>
   <a class="btn" href="#get">Get the Guide</a>
  </div>
  <p class="foot">© 2026 Jay Boice · <a href="/">jayboice.co</a></p>
