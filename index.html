@@ -37,7 +37,7 @@ a{text-decoration:none;color:inherit}
 .btn.ghost{background:transparent;color:#fff;border:1px solid #333}
 .btn.ghost:hover{border-color:#3BA7FF}
 .ap{display:grid;grid-template-columns:1.25fr 1fr;padding:0;margin-bottom:20px}
-.ap img{width:100%;height:100%;object-fit:contain;display:block;background:#1d1d1d}
+.ap img{width:100%;height:100%;object-fit:cover;display:block;background:#1d1d1d}
 .ap .in{padding:28px}
 .list{list-style:none;padding:0;margin:0 0 20px;color:#D0D0D0;font-size:15px;line-height:2}
 .list li:before{content:"\2713";color:#3BA7FF;font-weight:700;margin-right:10px}
@@ -123,6 +123,7 @@ a{text-decoration:none;color:inherit}
    <p class="p">Stay pain free and keep playing. The 12 moves I use for my neck, shoulders, back, and knees, in two 10-minute routines. <b style="color:#fff">Absolutely free.</b></p>
    <img class="mock" src="img/bulletproof-mockup.png" alt="Bulletproof Your Body free guide">
    <a class="btn" href="https://jayboice.beehiiv.com/subscribe">Get It Free</a>
+   <p class="price">Sent straight to your inbox.</p>
   </div>
   <div class="card guide">
    <p class="eyebrow">Programs</p>
@@ -164,9 +165,11 @@ a{text-decoration:none;color:inherit}
 </div>
 <script>
 (function(){var cards=[].slice.call(document.querySelectorAll('.card'));
-function pick(){var mid=window.innerHeight/2,best=null,bd=1e9;
-cards.forEach(function(c){var r=c.getBoundingClientRect();var d=(r.top<=mid&&r.bottom>=mid)?0:Math.min(Math.abs(r.top-mid),Math.abs(r.bottom-mid));if(d<bd){bd=d;best=c}});
-cards.forEach(function(c){c.classList.toggle('lit',c===best)})}
+function groups(){var g=[];cards.forEach(function(c){var t=Math.round(c.getBoundingClientRect().top+window.scrollY);var f=g.filter(function(x){return Math.abs(x.t-t)<8})[0];if(f)f.c.push(c);else g.push({t:t,c:[c]})});return g}
+function pick(){var g=groups(),max=document.documentElement.scrollHeight-window.innerHeight,p=max>0?Math.min(1,window.scrollY/max):1;
+var line=window.innerHeight*(0.5+0.35*p),best=null,bd=1e9;
+if(window.scrollY>=max-4)best=g[g.length-1];else g.forEach(function(x){var r=x.c[0].getBoundingClientRect();var d=(r.top<=line&&r.bottom>=line)?0:Math.min(Math.abs(r.top-line),Math.abs(r.bottom-line));if(d<bd){bd=d;best=x}});
+cards.forEach(function(c){c.classList.toggle('lit',best&&best.c.indexOf(c)>-1)})}
 window.addEventListener('scroll',pick,{passive:true});window.addEventListener('resize',pick);pick();})();
 </script>
 </body>
