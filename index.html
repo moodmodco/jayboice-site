@@ -36,9 +36,10 @@ a{text-decoration:none;color:inherit}
 .btn:hover{background:#62b9ff}
 .btn.ghost{background:transparent;color:#fff;border:1px solid #333}
 .btn.ghost:hover{border-color:#3BA7FF}
-.ap{display:grid;grid-template-columns:1.25fr 1fr;padding:0;margin-bottom:20px}
-.ap img{width:100%;height:100%;object-fit:cover;display:block;background:#1d1d1d}
-.ap .in{padding:28px}
+.ap{padding:0;margin-bottom:20px}
+.ap img{width:100%;height:auto;display:block}
+.ap .in{padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:10px 40px;align-items:start}.ap .in .list{margin:4px 0 0}.ap .in .btn{margin-top:4px}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 16px}.thumbs img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;background:#fff}
 .list{list-style:none;padding:0;margin:0 0 20px;color:#D0D0D0;font-size:15px;line-height:2}
 .list li:before{content:"\2713";color:#3BA7FF;font-weight:700;margin-right:10px}
 .price{color:#8f8f8f;font-size:13px;text-align:center;margin:10px 0 0}
@@ -69,7 +70,7 @@ a{text-decoration:none;color:inherit}
  .bio{font-size:15px}
  .social{display:grid;grid-template-columns:repeat(3,1fr);max-width:none;width:100%}
  .social a{text-align:center;padding:9px 0}
- .ap,.row2,.row3{grid-template-columns:1fr}
+ .ap .in,.row2,.row3{grid-template-columns:1fr}
  .row2,.row3{gap:14px;margin-bottom:14px}.ap{margin-bottom:14px}
  .ap .in,.card{padding:20px}.ap{padding:0}
  .h{font-size:23px}
@@ -79,7 +80,7 @@ a{text-decoration:none;color:inherit}
 </head>
 <body>
 <div class="wrap">
- <div class="banner"><img src="img/banner.jpg?v=2" alt="Jay Boice training, recovering, and cooking"></div>
+ <div class="banner"><img src="img/banner.jpg?v=3" alt="Jay Boice training, recovering, and cooking"></div>
  <div class="profile">
   <img class="avatar" src="img/headshot.jpg" alt="Jay Boice">
   <div>
@@ -100,11 +101,13 @@ a{text-decoration:none;color:inherit}
  </div>
 
  <div class="card ap">
-  <img src="img/age-proof-inside.jpg?v=2" alt="Inside Age Proof: 9 courses">
+  <img src="img/age-proof-inside.jpg?v=3" alt="Inside Age Proof: 9 courses">
   <div class="in">
+   <div>
    <p class="eyebrow">My community</p>
    <h2 class="h">Age Proof</h2>
    <p class="p">Everything I know about staying athletic and looking younger as you age, in one place.</p>
+   </div>
    <ul class="list">
     <li><b style="color:#fff">All my programs included</b> ($25 value)</li>
     <li>Workout programs to build or maintain</li>
@@ -112,7 +115,7 @@ a{text-decoration:none;color:inherit}
     <li>Monthly challenges and live Q&amp;A</li>
     <li>Direct access to me</li>
    </ul>
-   <a class="btn" href="https://www.skool.com/age-proof-6145/about">Join Age Proof</a>
+   <div style="grid-column:1/-1"><a class="btn" href="https://www.skool.com/age-proof-6145/about">Join Age Proof</a></div>
   </div>
  </div>
 
@@ -151,13 +154,19 @@ a{text-decoration:none;color:inherit}
   <div class="card small">
    <p class="eyebrow">Clothing</p>
    <h2 class="h">Happyface</h2>
-   <p class="p">New designs at happyface.com.</p>
+   <p class="p">Hats, crews, and tees. New designs at happyface.com.</p>
+   <div class="thumbs"><img src="https://cdn.shopify.com/s/files/1/0350/6421/7645/files/hats.png" alt="Happyface hats"><img src="https://cdn.shopify.com/s/files/1/0350/6421/7645/files/sweaters.png" alt="Happyface crewnecks"><img src="https://cdn.shopify.com/s/files/1/0350/6421/7645/products/Shirt2.jpg" alt="Happyface tee"></div>
    <a class="btn ghost" href="https://happyface.com">Shop Happyface</a>
   </div>
   <div class="card small">
    <p class="eyebrow">Build your own</p>
    <h2 class="h">Start a Community</h2>
-   <p class="p">Skool is what I use for Age Proof.</p>
+   <p class="p">Skool is what I use to run Age Proof. If you want to build your own, this is where I'd start.</p>
+   <ul class="list" style="font-size:14px;line-height:1.9">
+    <li>Courses, chat, and events in one place</li>
+    <li>Free or paid, your call</li>
+    <li>No website or tech skills needed</li>
+   </ul>
    <a class="btn ghost" href="https://www.skool.com/signup?ref=7e789b739aa14d488227434dbf9db50c">Start Here</a>
   </div>
  </div>
